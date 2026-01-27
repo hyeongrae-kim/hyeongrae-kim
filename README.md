@@ -17,20 +17,28 @@ Here are some ideas to get you started:
 
 ## Hi I'm hyeongrae 👋
 ### 👨‍💻 About me
-- Kyungpook national university Digital Humanities Lab Researcher <sub><b>(2024.10 ~ )</b></sub>
+- Kyungpook National University Digital Humanities Lab Visiting Researcher <sub><b>(2024.09 ~ 2026.08)</b></sub>
+- Kyungpook National University <sub><b>(2022.03 ~ 2026.08) Transfer from KNU. B.S. in Computer Science</b></sub>
 - Basic Five Co-Founder <sub><b>(2024.03 ~ 2024.09)</b></sub>
 - Software Maestro 14th <sub><b>(2023.04 ~ 2024.01)</b></sub>
-- Kyungpook National University <sub><b>(2022.03 ~ 2024.02) Transfer from KNU. Voluntary Withdrawal</b></sub>
 - Keimyung University <sub><b>(2018.03 ~ 2022.02) Voluntary Withdrawal</b></sub>
+
 ### 📚 Stacks
 <div>
-  <img src="https://img.shields.io/badge/c-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"> 
-  <img src="https://img.shields.io/badge/Java-0175C2?style=for-the-badge&logo=Java&logoColor=white"> 
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <br>
-  <img src="https://img.shields.io/badge/flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-  <img src="https://img.shields.io/badge/firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
+  <br>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
 </div>
 
 ### ⚗️ BOJ Stats
