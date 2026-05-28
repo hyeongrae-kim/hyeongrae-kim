@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 
 ## Hi I'm hyeongrae 👋
 ### 👨‍💻 About me
-- Kyungpook National University Digital Humanities Lab Visiting Researcher <sub><b>(2024.09 ~ 2026.08)</b></sub>
+- Kyungpook National University Digital Humanities Lab Visiting Researcher <sub><b>(2025.02 ~ 2026.08)</b></sub>
 - Kyungpook National University <sub><b>(2022.03 ~ 2026.08) Transfer from KNU. B.S. in Computer Science</b></sub>
-- Basic Five Co-Founder <sub><b>(2024.03 ~ 2024.09)</b></sub>
+- Basic Five Co-Founder <sub><b>(2024.03 ~ 2025.01)</b></sub>
 - Software Maestro 14th <sub><b>(2023.04 ~ 2024.01)</b></sub>
 - Keimyung University <sub><b>(2018.03 ~ 2022.02) Voluntary Withdrawal</b></sub>
 
